@@ -19,6 +19,8 @@
 
 ### Q1 - Based on the accounts of the witnesses and individuals close to the victim, it has become clear that the victim was interested in trading. This has led him to invest all of his money and acquire debt. Can you identify the SHA256 of the trading application the victim primarily used on his phone?
 
+qwoooo
+
 ### Q2 - According to the testimony of the victim's best friend, he said, "While we were together, my friend got several calls he avoided. He said he owed the caller a lot of money but couldn't repay now". How much does the victim owe this person?
 
 ### Q3 - What is the name of the person to whom the victim owes money?
@@ -35,4 +37,4 @@
 
 ### Remediation Steps
 
-## References + achievement link (if applicable)
+## References + achievement link (if applicable) 
