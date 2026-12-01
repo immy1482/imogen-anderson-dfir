@@ -1,6 +1,6 @@
 ### ୨୧ Introduction to CryptoHack ୨୧
 
-**COURSE COMPLETED** ♡
+**COURSE COMPLETED** 
 
 ⋆‧°𓏲ּ𝄢 ⋆˚꩜｡.𖥔 ݁ ˖
 ------------------------------------------------------------------------
@@ -79,17 +79,6 @@ Some of the Python functions and libraries I used along the way:
 -   A short single-byte key can be tested with brute force.
 -   Python is useful for automating cryptography challenges and handling
     byte-level operations.
-
-## ♡ A little reflection
-
-This course gave me a first practical introduction to cryptography
-through small, hands-on challenges. I got to practise using Python to
-convert between characters, bytes, hexadecimal and integers, as well as
-experiment with XOR encryption and decryption.
-
-I also became more comfortable working with byte strings, importing
-cryptography-related libraries and breaking a problem down into smaller
-steps rather than trying to guess the answer.
 
 **Big takeaway:** understanding how data is represented is an important
 first step towards understanding how it can be protected, encrypted and
