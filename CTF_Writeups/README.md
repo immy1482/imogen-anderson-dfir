@@ -9,30 +9,11 @@ A structured collection of investigation reports, lab walkthroughs, and challeng
 | Platform | Profile / Status | Focus Areas |
 | :--- | :--- | :--- |
 | **CyberDefenders** | [https://cyberdefenders.org/p/immy1482](#) | Blue Team Labs, Disk/Memory Forensics, Network PCAPs |
-| **Hack The Box** | [Your Profile Link](#) | Sherlocks (DFIR), Retired Machines, Web Security |
 | **TryHackMe** | [https://tryhackme.com/p/imogenanderson25](#) | Blue Team Pathways, SOC Analyst Labs, OWASP |
 | **Blue Team Labs Online** | [https://blueteamlabs.online/home/user/d964d4cc6848a065ebe8f4](#) | Incident Response Scenarios, Log Analysis |
 
 ---
 
-## Write-Up Index ⋆˚꩜｡
-
-### Digital Forensics & Incident Response (DFIR)
-
-| ID | Lab / Challenge Name | Platform | Category / Domain | Key Tools Used | Report Link |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **DF-01** | *[Insert Lab Name]* | CyberDefenders | Memory Forensics | Volatility 3, WinPmem | [View Report](./cyberdefenders/lab-01.md) |
-| **DF-02** | *[Insert Sherlock Name]* | Hack The Box | Disk & Artifact Analysis | Eric Zimmerman Tools, KAPE | [View Report](./hackthebox/sherlock-01.md) |
-| **DF-03** | *[Insert Lab Name]* | Blue Team Labs | Network Analysis | Wireshark, NetworkMiner | [View Report](./btlo/lab-01.md) |
-
-### Web Security & Fundamentals
-
-| ID | Lab / Module Name | Platform | Vulnerability / Topic | Key Tools Used | Report Link |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **WEB-01** | Detecting Web Attacks | LetsDefend | Web Fundamentals, SOC Analysis | SQL Injection, Cross-Site Scripting, IDOR | [View Report](./letsdefend/detecting-web-attacks.md) |
-| **WEB-02** | XXE Infiltration Lab Writeup | CyberDefenders | XXE Injection | Burp Suite Repeater | [View Report](./cyberdefenders/xxe-infiltration.md) |
-
----
 
 ## Responsible Disclosure & Anti-Spoiler Policy ⋆˚꩜｡
 
