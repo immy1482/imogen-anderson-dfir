@@ -1,11 +1,10 @@
-### ୨୧ Introduction to CryptoHack ୨୧
+### Introduction to CryptoHack 
 
 **COURSE COMPLETED** 
 
-⋆‧°𓏲ּ𝄢 ⋆˚꩜｡.𖥔 ݁ ˖
 ------------------------------------------------------------------------
 
-## ✧ Course details
+## Course details
 
   --------------------- ---------------------------------------
   **Platform**          [CryptoHack](https://cryptohack.org/)
@@ -15,7 +14,7 @@
   **Focus**             Cryptography fundamentals and Python
   --------------------- ---------------------------------------
 
-## 𖥔 ݁ ˖ What I worked through
+## What I worked through
 
 During this introduction, I explored the foundations of representing,
 converting and manipulating data, then used those ideas to solve
@@ -36,7 +35,7 @@ practical XOR challenges.
 -   **Repeating-key XOR** --- using a known plaintext prefix to help
     recover a repeating key and decrypt a message.
 
-## ⋆˚꩜｡ Python toolkit
+## Python toolkit
 
 Some of the Python functions and libraries I used along the way:
 
@@ -67,7 +66,7 @@ Some of the Python functions and libraries I used along the way:
   `pwn.xor()`                         Pwntools helper for XORing data.
   -----------------------------------------------------------------------
 
-## ✧ Key things I learned
+## Key things I learned
 
 -   Encoded data is not necessarily encrypted data. Encoding changes its
     representation; encryption uses a key to protect information.

@@ -1,8 +1,7 @@
-### ୨୧ Asymmetric Cryptography ୨୧
+###  Asymmetric Cryptography 
 
 **COURSE COMPLETED**
 
-⋆‧°𓏲ּ𝄢 ⋆˚꩜｡.𖥔 ݁ ˖
 ------------------------------------------------------------------------
 
 ## ✧ Course details
@@ -16,7 +15,7 @@
                         foundations
   --------------------- ---------------------------------------
 
-## 𖥔 ݁ ˖ What I worked through
+## What I worked through
 
 During this section, I explored asymmetric cryptography and the
 mathematical principles behind public-key encryption. I worked through
@@ -42,7 +41,7 @@ relationship between public and private keys.
   in mathematical implementations or key generation can compromise
   RSA security.
 
-## ⋆˚꩜｡ Python toolkit
+## Python toolkit
 
 Some of the Python functions and libraries useful for working through
 asymmetric cryptography challenges:
@@ -84,7 +83,7 @@ asymmetric cryptography challenges:
                                       divisor of two integers.
   -----------------------------------------------------------------------
 
-## ✧ Key things I learned
+## Key things I learned
 
 - Asymmetric cryptography uses a pair of mathematically related keys
   rather than a single shared secret key.
