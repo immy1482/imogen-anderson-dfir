@@ -68,8 +68,6 @@ On screenshot 5 it shows their steam account. All I really had to do was search 
 Because I conducted a google search, it also brought up her instagram page as shown in screenshot 6. It is https://www.instagram.com/emarseille99/?hl=en. 
 
 
-
-
 ### Q6 - Where did the insider go on the holiday? (Country only)
 
 
